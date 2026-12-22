@@ -1,12 +1,13 @@
 import tracker
 
+
 def test_add_habit(tmp_path, monkeypatch):
-    test_file = tmp_path / "habits.json"
+    tmp_path / "habits.json"
 
     monkeypatch.setattr(
         tracker,
         "load_habits",
-        lambda: []
+        list
     )
 
     saved = []
@@ -66,7 +67,7 @@ def test_complete_invalid_habit(monkeypatch):
     monkeypatch.setattr(
         tracker,
         "load_habits",
-        lambda: []
+        list
     )
 
     result = tracker.complete_habit(0)

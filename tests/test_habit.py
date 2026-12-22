@@ -1,5 +1,6 @@
 from habit import Habit
 
+
 def test_create_habit():
     habit = Habit("Study Japanese")
 

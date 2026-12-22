@@ -5,10 +5,10 @@
 
 from tracker import (
     add_habit,
-    view_habits,
-    complete_habit,
     calculate_progress,
-    delete_habit
+    complete_habit,
+    delete_habit,
+    view_habits,
 )
 
 

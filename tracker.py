@@ -1,5 +1,5 @@
 from datetime import date
-from habit import Habit
+
 from storage import load_habits, save_habits
 
 
@@ -57,3 +57,6 @@ def delete_habit(index):
     habits.pop(index)
     save_habits(habits)
     return True
+
+# def unsafe_example(user_input):
+#     return eval(user_input)
