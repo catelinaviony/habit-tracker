@@ -1,0 +1,12 @@
+[
+    {
+        "name": "Drink",
+        "completed_dates": [
+            "2026-12-22"
+        ]
+    },
+    {
+        "name": "Workout",
+        "completed_dates": []
+    }
+]
