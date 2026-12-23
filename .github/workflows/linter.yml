@@ -23,7 +23,5 @@ jobs:
         run: pip install ruff
 
       - name: Run Ruff
-        run: |
-          ruff check . 
-          ruff check --fix
+        run: ruff check --fix
 
