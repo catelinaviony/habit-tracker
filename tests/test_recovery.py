@@ -2,6 +2,7 @@ import pytest
 
 import storage
 
+
 def test_missing_file_recovery(tmp_path, monkeypatch):
     test_file = tmp_path / "habits.json"
     monkeypatch.setattr(storage, "DATA_FILE", str(test_file))

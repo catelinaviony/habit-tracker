@@ -13,7 +13,7 @@ def load_habits():
             habits = json.load(file)
 
         if not isinstance(habits, list):
-            raise ValueError("Invalid habit data: expected a list.")
+            raise TypeError("Invalid habit data: expected a list.")
 
         return habits
 
