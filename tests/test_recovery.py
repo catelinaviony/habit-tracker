@@ -31,5 +31,5 @@ def test_invalid_data_structure(tmp_path, monkeypatch):
 
     monkeypatch.setattr(storage, "DATA_FILE", str(test_file))
 
-    with pytest.raises(ValueError, match="expected a list"):
+    with pytest.raises(TypeError, match="expected a list"):
         storage.load_habits()
